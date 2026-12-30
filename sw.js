@@ -1,4 +1,4 @@
-const CACHE='huajian-xq-v9-my9osll7';
+const CACHE='huajian-xq-v9-my9pcjmt';
 const STATIC=['./','./index.html','./manifest.webmanifest','./icon.svg','./icon-192.png','./icon-512.png','./apple-touch-icon.png'];
 self.addEventListener('install',e=>{
  e.waitUntil(caches.open(CACHE).then(c=>c.addAll(STATIC)).then(()=>self.skipWaiting()));
