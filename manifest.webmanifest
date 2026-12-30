@@ -1,0 +1,25 @@
+{
+  "name": "花间漫游 · 小乔「时之魔女」",
+  "short_name": "花间漫游",
+  "description": "无需登录、多端浏览器即玩的 3D 唯美开放漫游游戏",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#232541",
+  "theme_color": "#232541",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
