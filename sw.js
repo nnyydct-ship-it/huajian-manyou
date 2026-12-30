@@ -1,25 +1,36 @@
-const CACHE='huajian-xq-v13-myaciqs3';
-const STATIC=['./','./index.html','./manifest.webmanifest','./icon.svg','./icon-192.png','./icon-512.png','./apple-touch-icon.png'];
+const CACHE='huajian-xq-v14-84366f3e5a62'
+const STATIC=['index.html','studio.html','tsaritsa.html','manifest.webmanifest','icon.svg','icon-192.png','icon-512.png','apple-touch-icon.png']
+const BASE=self.registration.scope
 self.addEventListener('install',e=>{
- e.waitUntil(caches.open(CACHE).then(c=>c.addAll(STATIC)).then(()=>self.skipWaiting()));
-});
+ e.waitUntil((async()=>{
+  const c=await caches.open(CACHE)
+  await c.addAll(STATIC.map(name=>new Request(new URL(name,BASE),{cache:'reload'})))
+  await self.skipWaiting()
+ })())
+})
 self.addEventListener('activate',e=>{
- e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith('huajian-xq-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()));
-});
+ e.waitUntil((async()=>{
+  for(const k of await caches.keys())if(k.startsWith('huajian-xq-')&&k!==CACHE)await caches.delete(k)
+  await self.clients.claim()
+ })())
+})
 self.addEventListener('fetch',e=>{
- const req=e.request;
- if(req.method!=='GET')return;
- const url=new URL(req.url);
- if(!url.href.startsWith(self.registration.scope))return;
- if(req.mode==='navigate'||url.pathname.endsWith('.html')||url.pathname.endsWith('/')){
-  e.respondWith(fetch(req).then(res=>{
-   if(res.ok){const copy=res.clone();caches.open(CACHE).then(c=>c.put(req,copy));}
-   return res;
-  }).catch(()=>caches.match(req).then(r=>r||caches.match('./index.html'))));
-  return;
- }
- e.respondWith(caches.match(req).then(cached=>cached||fetch(req).then(res=>{
-  if(res.ok){const copy=res.clone();caches.open(CACHE).then(c=>c.put(req,copy));}
-  return res;
- })));
-});
+ const req=e.request
+ if(req.method!=='GET'||!req.url.startsWith(BASE))return
+ const rel=req.url.slice(BASE.length).split(/[?#]/)[0]||'index.html'
+ if(!STATIC.includes(rel))return
+ const key=new URL(rel,BASE).href
+ if(rel.endsWith('.html')){
+  e.respondWith((async()=>{
+   const c=await caches.open(CACHE)
+   try{
+    const response=await fetch(req)
+    if(response.ok){try{await c.put(key,response.clone())}catch{}}
+    if(response.ok||response.status<500)return response
+    return (await c.match(key))||response
+   }catch{
+    return (await c.match(key))||Response.error()
+   }
+  })())
+ }else e.respondWith(caches.open(CACHE).then(c=>c.match(key)).then(r=>r||fetch(req)))
+})
