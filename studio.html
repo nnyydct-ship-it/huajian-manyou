@@ -57,11 +57,13 @@ body:not(.clean) #return,.clean.quiet #return{opacity:0;pointer-events:none}
 @media(max-width:900px){body{--side:22px;--y:26px;--bottom:24px}#help{display:none}.modes button{padding:0 12px;min-width:76px}.tools{gap:8px}.tools button,#start,#return{width:39px;height:39px}.views button{font-size:12px;min-width:64px;gap:9px}.views button.active:before{width:13px}}
 @media(max-width:680px){
  body{--side:16px;--y:max(18px,env(safe-area-inset-top));--bottom:max(19px,env(safe-area-inset-bottom))}#mark{font-size:10px;gap:6px;letter-spacing:.12em}#mark svg{width:19px;height:19px}#mark i{width:13px}h1{font-size:26px;margin:7px 0 6px}#name{gap:7px;margin-top:6px}#name strong{font-size:13px;letter-spacing:.17em}#name b{font-size:10px}
- .tools button,#return{width:34px;height:34px}.tools{gap:6px}.tools svg{width:17px;height:17px}.tools .outfit-bar button{height:28px;padding:0 10px;font-size:11.5px}
+ .tools button,#return{width:34px;height:34px}.tools{gap:6px}.tools svg{width:17px;height:17px}
+ .tools .outfit-bar{position:fixed;top:calc(var(--y) + 44px);right:var(--side);z-index:4}
+ .tools .outfit-bar button{height:28px;padding:0 11px;font-size:11.5px}
  nav{gap:7px}.modes{padding:4px;gap:1px}.modes button{padding:0 11px;min-width:0;font-size:12px;letter-spacing:.05em;height:36px;gap:5px}.modes button svg{width:17px;height:17px}
  .views{top:auto;bottom:calc(var(--bottom) + 58px);right:50%;transform:translateX(50%);flex-direction:row;gap:13px}
  .views button{height:33px;border-radius:16px;min-width:0;gap:0;letter-spacing:.05em;font-size:12px;padding:0 2px}
- .views button:after,.views button:before{display:none}#reset{top:calc(var(--y) + 42px);right:var(--side);height:33px;width:35px;padding:0;font-size:0;gap:0}
+ .views button:after,.views button:before{display:none}#reset{top:calc(var(--y) + 86px);right:var(--side);height:33px;width:35px;padding:0;font-size:0;gap:0}
  .detail header h1{font-size:19px}.detail #name,.detail #mark{display:none}
  .macro-pills{display:none}
 }
