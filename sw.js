@@ -1,4 +1,4 @@
-const CACHE='huajian-xq-fuxuan-e0a14716e9b1'
+const CACHE='huajian-xq-fuxuan-7ff75c106a73'
 const STATIC=['index.html','studio.html','tsaritsa.html','fuxuan.html','manifest.webmanifest','icon.svg','icon-192.png','icon-512.png','apple-touch-icon.png']
 const BASE=self.registration.scope
 self.addEventListener('install',e=>{
