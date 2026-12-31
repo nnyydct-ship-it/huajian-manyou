@@ -1,5 +1,5 @@
-const CACHE='huajian-xq-fuxuan-dac346078d73'
-const STATIC=['index.html','studio.html','tsaritsa.html','fuxuan.html','shorekeeper.html','xiaoxi.html','manifest.webmanifest','icon.svg','icon-192.png','icon-512.png','apple-touch-icon.png']
+const CACHE='huajian-xq-fuxuan-e36c48f7a802'
+const STATIC=['index.html','studio.html','tsaritsa.html','fuxuan.html','yuebai.html','shorekeeper.html','yexi.html','xiaoxi.html','xuegao.html','manifest.webmanifest','icon.svg','icon-192.png','icon-512.png','apple-touch-icon.png']
 const BASE=self.registration.scope
 self.addEventListener('install',e=>{
  e.waitUntil((async()=>{
@@ -24,7 +24,8 @@ self.addEventListener('fetch',e=>{
   e.respondWith((async()=>{
    const c=await caches.open(CACHE)
    try{
-    const response=await fetch(req)
+    // Revalidate the HTML even when a browser still has a fresh copy of an earlier release.
+    const response=await fetch(req,{cache:'no-cache'})
     if(response.ok){try{await c.put(key,response.clone())}catch{}}
     if(response.ok||response.status<500)return response
     return (await c.match(key))||response
