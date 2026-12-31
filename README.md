@@ -8,8 +8,10 @@
 
 [符玄鉴赏](https://nnyydct-ship-it.github.io/huajian-manyou/fuxuan.html)　｜　[小乔鉴赏](https://nnyydct-ship-it.github.io/huajian-manyou/studio.html)　｜　[女皇鉴赏](https://nnyydct-ship-it.github.io/huajian-manyou/tsaritsa.html)
 
-[月白漫游](https://nnyydct-ship-it.github.io/huajian-manyou/?hero=fuxuan&outfit=moon)　｜　[夜阑漫游](https://nnyydct-ship-it.github.io/huajian-manyou/?hero=tsaritsa&outfit=noir)　｜　[月白鉴赏](https://nnyydct-ship-it.github.io/huajian-manyou/fuxuan.html?outfit=moon)　｜　[夜阑鉴赏](https://nnyydct-ship-it.github.io/huajian-manyou/tsaritsa.html?outfit=noir)
+[玄绡漫游](https://nnyydct-ship-it.github.io/huajian-manyou/?hero=tsaritsa&outfit=veil)　｜　[玄绡鉴赏](https://nnyydct-ship-it.github.io/huajian-manyou/tsaritsa.html?outfit=veil)　｜　[夜阑漫游](https://nnyydct-ship-it.github.io/huajian-manyou/?hero=tsaritsa&outfit=noir)　｜　[夜阑鉴赏](https://nnyydct-ship-it.github.io/huajian-manyou/tsaritsa.html?outfit=noir)
 
-在游戏顶部点服装名，或按 Y 切换服装。符玄有「穷观」与「月白」，女皇有「霜绡」与「夜阑」。
+[雪糕漫游](https://nnyydct-ship-it.github.io/huajian-manyou/?hero=qiao&outfit=snow)　｜　[雪糕鉴赏](https://nnyydct-ship-it.github.io/huajian-manyou/studio.html?outfit=snow)　｜　[月白漫游](https://nnyydct-ship-it.github.io/huajian-manyou/?hero=fuxuan&outfit=moon)　｜　[月白鉴赏](https://nnyydct-ship-it.github.io/huajian-manyou/fuxuan.html?outfit=moon)
+
+在游戏顶部点服装名，或按 Y 切换服装。小乔有「魔女」与「雪糕」，符玄有「穷观」与「月白」，女皇有「霜绡」、「玄绡」与「夜阑」。
 
 鉴赏页可竖屏观看。拖动环绕，双指缩放。符玄与女皇可双击局部跟焦，点相机保存高清留影。
