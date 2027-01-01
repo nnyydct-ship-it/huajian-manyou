@@ -1,16 +1,16 @@
 # 花间漫游
 
-[进入花间漫游](https://nnyydct-ship-it.github.io/huajian-manyou/?v=78a6120013ad)　·　5 位角色，11 套服装
+[进入花间漫游](https://nnyydct-ship-it.github.io/huajian-manyou/?v=e19739e590ac)　·　5 位角色，11 套服装
 
 手机横屏游玩，点顶部角色名换人，点服装名换装。电脑按 **Tab** 换人，按 **Y** 换装，按 **F** 飞行。
 
 | 角色 | 进入漫游 | 三维鉴赏 |
 | --- | --- | --- |
-| 小乔 | [魔女](https://nnyydct-ship-it.github.io/huajian-manyou/?hero=qiao&v=78a6120013ad) | [小乔鉴赏](https://nnyydct-ship-it.github.io/huajian-manyou/studio.html?v=78a6120013ad) |
-| 冰之女皇 | [霜绡](https://nnyydct-ship-it.github.io/huajian-manyou/?hero=tsaritsa&v=78a6120013ad) | [冰之女皇鉴赏](https://nnyydct-ship-it.github.io/huajian-manyou/tsaritsa.html?v=78a6120013ad) |
-| 符玄 | [穷观](https://nnyydct-ship-it.github.io/huajian-manyou/?hero=fuxuan&v=78a6120013ad) | [符玄鉴赏](https://nnyydct-ship-it.github.io/huajian-manyou/fuxuan.html?v=78a6120013ad) |
-| 守岸人 | [如始亦终](https://nnyydct-ship-it.github.io/huajian-manyou/?hero=shorekeeper&v=78a6120013ad) | [守岸人鉴赏](https://nnyydct-ship-it.github.io/huajian-manyou/shorekeeper.html?v=78a6120013ad) |
-| 八重神子 | [鸣神](https://nnyydct-ship-it.github.io/huajian-manyou/?hero=yae&v=78a6120013ad) | [八重神子鉴赏](https://nnyydct-ship-it.github.io/huajian-manyou/yae.html?v=78a6120013ad) |
+| 小乔 | [魔女](https://nnyydct-ship-it.github.io/huajian-manyou/?hero=qiao&v=e19739e590ac) | [小乔鉴赏](https://nnyydct-ship-it.github.io/huajian-manyou/studio.html?v=e19739e590ac) |
+| 冰之女皇 | [霜绡](https://nnyydct-ship-it.github.io/huajian-manyou/?hero=tsaritsa&v=e19739e590ac) | [冰之女皇鉴赏](https://nnyydct-ship-it.github.io/huajian-manyou/tsaritsa.html?v=e19739e590ac) |
+| 符玄 | [穷观](https://nnyydct-ship-it.github.io/huajian-manyou/?hero=fuxuan&v=e19739e590ac) | [符玄鉴赏](https://nnyydct-ship-it.github.io/huajian-manyou/fuxuan.html?v=e19739e590ac) |
+| 守岸人 | [如始亦终](https://nnyydct-ship-it.github.io/huajian-manyou/?hero=shorekeeper&v=e19739e590ac) | [守岸人鉴赏](https://nnyydct-ship-it.github.io/huajian-manyou/shorekeeper.html?v=e19739e590ac) |
+| 八重神子 | [鸣神](https://nnyydct-ship-it.github.io/huajian-manyou/?hero=yae&v=e19739e590ac) | [八重神子鉴赏](https://nnyydct-ship-it.github.io/huajian-manyou/yae.html?v=e19739e590ac) |
 
 按表中顺序循环换人。顶部的数字表示当前角色的位置，例如「八重神子 5/5」。
 
@@ -18,12 +18,12 @@
 
 | 角色与服装 | 进入漫游 | 三维鉴赏 |
 | --- | --- | --- |
-| 小乔 · 雪糕 | [漫游](https://nnyydct-ship-it.github.io/huajian-manyou/?hero=qiao&outfit=snow&v=78a6120013ad) | [鉴赏](https://nnyydct-ship-it.github.io/huajian-manyou/xuegao.html?v=78a6120013ad) |
-| 小乔 · 雪隙 | [漫游](https://nnyydct-ship-it.github.io/huajian-manyou/?hero=qiao&outfit=lace&v=78a6120013ad) | [鉴赏](https://nnyydct-ship-it.github.io/huajian-manyou/xiaoxi.html?v=78a6120013ad) |
-| 冰之女皇 · 夜阑 | [漫游](https://nnyydct-ship-it.github.io/huajian-manyou/?hero=tsaritsa&outfit=noir&v=78a6120013ad) | [鉴赏](https://nnyydct-ship-it.github.io/huajian-manyou/tsaritsa.html?outfit=noir&v=78a6120013ad) |
-| 符玄 · 月白 | [漫游](https://nnyydct-ship-it.github.io/huajian-manyou/?hero=fuxuan&outfit=moon&v=78a6120013ad) | [鉴赏](https://nnyydct-ship-it.github.io/huajian-manyou/yuebai.html?v=78a6120013ad) |
-| 守岸人 · 夜汐 | [漫游](https://nnyydct-ship-it.github.io/huajian-manyou/?hero=shorekeeper&outfit=noir&v=78a6120013ad) | [鉴赏](https://nnyydct-ship-it.github.io/huajian-manyou/yexi.html?v=78a6120013ad) |
-| 八重神子 · 白樱 | [漫游](https://nnyydct-ship-it.github.io/huajian-manyou/?hero=yae&outfit=sakura&v=78a6120013ad) | [鉴赏](https://nnyydct-ship-it.github.io/huajian-manyou/yae.html?outfit=sakura&view=silk&v=78a6120013ad) |
+| 小乔 · 雪糕 | [漫游](https://nnyydct-ship-it.github.io/huajian-manyou/?hero=qiao&outfit=snow&v=e19739e590ac) | [鉴赏](https://nnyydct-ship-it.github.io/huajian-manyou/xuegao.html?v=e19739e590ac) |
+| 小乔 · 雪隙 | [漫游](https://nnyydct-ship-it.github.io/huajian-manyou/?hero=qiao&outfit=lace&v=e19739e590ac) | [鉴赏](https://nnyydct-ship-it.github.io/huajian-manyou/xiaoxi.html?v=e19739e590ac) |
+| 冰之女皇 · 夜阑 | [漫游](https://nnyydct-ship-it.github.io/huajian-manyou/?hero=tsaritsa&outfit=noir&v=e19739e590ac) | [鉴赏](https://nnyydct-ship-it.github.io/huajian-manyou/tsaritsa.html?outfit=noir&v=e19739e590ac) |
+| 符玄 · 月白 | [漫游](https://nnyydct-ship-it.github.io/huajian-manyou/?hero=fuxuan&outfit=moon&v=e19739e590ac) | [鉴赏](https://nnyydct-ship-it.github.io/huajian-manyou/yuebai.html?v=e19739e590ac) |
+| 守岸人 · 夜汐 | [漫游](https://nnyydct-ship-it.github.io/huajian-manyou/?hero=shorekeeper&outfit=noir&v=e19739e590ac) | [鉴赏](https://nnyydct-ship-it.github.io/huajian-manyou/yexi.html?v=e19739e590ac) |
+| 八重神子 · 白樱 | [漫游](https://nnyydct-ship-it.github.io/huajian-manyou/?hero=yae&outfit=sakura&v=e19739e590ac) | [鉴赏](https://nnyydct-ship-it.github.io/huajian-manyou/yae.html?outfit=sakura&view=silk&v=e19739e590ac) |
 
 ## 操作提示
 
